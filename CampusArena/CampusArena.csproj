@@ -1,0 +1,15 @@
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)'==''">Debug</Configuration>
+    <OutputType>WinExe</OutputType><AssemblyName>CampusArena</AssemblyName>
+    <ProjectGuid>{2BB0D8CD-7A3B-4322-A2F9-88A04E4E36B7}</ProjectGuid>
+    <RootNamespace>CampusArena</RootNamespace><TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/>
+    <Reference Include="System.Drawing"/><Reference Include="System.Windows.Forms"/>
+    <Compile Include="Juego.cs"/><Compile Include="Materias.cs"/><Compile Include="Escenario.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

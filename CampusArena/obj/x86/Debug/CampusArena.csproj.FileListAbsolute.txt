@@ -1,0 +1,6 @@
+C:\Users\angel\Downloads\CampusArena_Animado\CampusArena\bin\Debug\CampusArena.exe
+C:\Users\angel\Downloads\CampusArena_Animado\CampusArena\bin\Debug\CampusArena.pdb
+C:\Users\angel\Downloads\CampusArena_Animado\CampusArena\obj\x86\Debug\CampusArena.csproj.AssemblyReference.cache
+C:\Users\angel\Downloads\CampusArena_Animado\CampusArena\obj\x86\Debug\CampusArena.csproj.CoreCompileInputs.cache
+C:\Users\angel\Downloads\CampusArena_Animado\CampusArena\obj\x86\Debug\CampusArena.exe
+C:\Users\angel\Downloads\CampusArena_Animado\CampusArena\obj\x86\Debug\CampusArena.pdb
